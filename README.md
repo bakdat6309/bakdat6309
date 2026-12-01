@@ -4,7 +4,7 @@
 
 ## GitHub статистикасы
 
-<img alt="Бақдаттың GitHub статистикасы" src="https://github-readme-stats-fast.vercel.app/api?username=bakdat6309&amp;show_icons=true&amp;hide_rank=true&amp;theme=github_dark&amp;disable_animations=true" width="376"> <img alt="Ашық репозиторийлердегі бағдарламалау тілдері" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=bakdat6309&amp;layout=compact&amp;theme=github_dark&amp;disable_animations=true" width="286">
+<img alt="Бақдаттың GitHub статистикасы" src="https://github-readme-stats-fast.vercel.app/api?username=bakdat6309&amp;show_icons=true&amp;hide_rank=true&amp;hide=issues,contribs&amp;theme=github_dark&amp;disable_animations=true" width="304"> <img alt="Ашық репозиторийлердегі бағдарламалау тілдері" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=bakdat6309&amp;layout=compact&amp;theme=github_dark&amp;disable_animations=true" width="300">
 
 ## Технологиялар
 
